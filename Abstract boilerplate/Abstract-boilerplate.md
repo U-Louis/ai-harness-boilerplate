@@ -4,7 +4,7 @@ What published practice still says about an agent harness when no language, fram
 
 This file is outer policy for a coding agent that already has a loop. Each prompt in [§17](#17-prompt-contracts) is one job. A later prompt may read an earlier artifact. It must not redo that job.
 
-Detailed notes for the claims in this file live in `harness-sources/` (01 through 17).
+Detailed notes for the claims in this file live in `harness-sources/` (01 through 19). Notes 18 and 19, read 26 November 2026, are the securing and security-testing dossiers. Their bars were not carried into this file.
 
 ---
 
@@ -1474,7 +1474,7 @@ Also refused, with the reasons in the source note: a reviewer that commits, a re
 
 ## 22. Sources
 
-Primary pages used for the rules above. The notes in `harness-sources/` (01 through 17) are the check for conflicts, second-hand pages, and claims that were not carried into this file.
+Primary pages used for the rules above. The notes in `harness-sources/` (01 through 19) are the check for conflicts, second-hand pages, and claims that were not carried into this file. Notes 18 and 19 were not used to rewrite §10.
 
 Harness, the runtime, and the outer policy:
 
@@ -1534,7 +1534,7 @@ Artifacts, workflow, modules:
 - Anthropic, dynamic workflows in Claude Code, engineering post 2 June 2026. <https://claude.com/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code>
 - Claude Code, code review. <https://code.claude.com/docs/en/code-review>
 
-Attributes, gates, tests, CI, measurement:
+Attributes, gates, tests, CI, measurement. How an application is secured, and how that is tested, are `harness-sources/18-securing-an-application.md` and `harness-sources/19-security-testing.md` (26 November 2026). Those notes do not change the security bars below.
 
 - OWASP ASVS. <https://asvs.dev/>
 - OWASP API Security Top 10, 2023, unrestricted resource consumption. <https://owasp.org/API-Security/editions/2023/en/0xa4-unrestricted-resource-consumption/>

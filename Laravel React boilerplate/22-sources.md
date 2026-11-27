@@ -1,6 +1,6 @@
 # 22. Sources and tool bindings
 
-**Abstract principle.** The digest's bibliography stays in `Abstract boilerplate/Abstract-boilerplate.md` §22. The notes in `Abstract boilerplate/harness-sources/` (01 through 17) are the check for conflicts and for claims that were not carried into the digest. This file binds those rules to commands and files. It does not add sources.
+**Abstract principle.** The digest's bibliography stays in `Abstract boilerplate/Abstract-boilerplate.md` §22. The notes in `Abstract boilerplate/harness-sources/` (01 through 19) are the check for conflicts and for claims that were not carried into the digest. Notes 18 and 19, on securing an application and on testing that it is secure, are not bound to a command here. This file binds the rules that were carried into the digest. It does not add sources.
 
 Digest: §22.
 
