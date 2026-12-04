@@ -2,7 +2,7 @@
 
 What published practice still says about an agent harness when no language, framework, or product domain is assumed. A project adapts it by filling a constitution. The prompts, artifacts, and gates below are that digest.
 
-This file is outer policy for a coding agent that already has a loop. Each prompt in [§17](#17-prompt-contracts) is one job. A later prompt may read an earlier artifact. It must not redo that job.
+This file is outer policy for a coding agent that already has a loop. Each prompt in [§17](#17-prompt-contracts) is one job. A later prompt may read an earlier artifact. It must not redo that job. The same policy, drawn as four lines, is [workflow.md](workflow.md). That file adds no rule.
 
 Detailed notes for the claims in this file live in `harness-sources/` (01 through 19). Notes 18 and 19, read 26 November 2026, are the securing and security-testing dossiers. Their bars were not carried into this file.
 
@@ -368,7 +368,7 @@ An `invalid` verdict has no `fix.md`. A reproduction that was not exercised cann
 
 ## 7. Outer workflow, from a glimpse to the pipeline
 
-The build moves from a glimpse to a release candidate in a fixed stage order, and a stage starts when its input artifact validates. After the feature list exists, the work proceeds one vertical slice at a time.
+The build moves from a glimpse to a release candidate in a fixed stage order, and a stage starts when its input artifact validates. After the feature list exists, the work proceeds one vertical slice at a time. The product line, the slice line, the bug line, and the ship line are drawn together in [workflow.md](workflow.md).
 
 ```text
 glimpse
