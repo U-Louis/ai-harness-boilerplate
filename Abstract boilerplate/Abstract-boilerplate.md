@@ -1474,7 +1474,7 @@ Also refused, with the reasons in the source note: a reviewer that commits, a re
 
 ## 22. Sources
 
-Primary pages used for the rules above. The notes in `harness-sources/` (01 through 20) are the check for conflicts, second-hand pages, and claims that were not carried into this file. Notes 18 and 19 were not used to rewrite §10. Note 20 was not used to add a glossary to §6.
+Primary pages used for the rules above. The notes in `harness-sources/` (01 through 21) are the check for conflicts, second-hand pages, and claims that were not carried into this file. Notes 18 and 19 were not used to rewrite §10. Note 20 was not used to add a glossary to §6. Note 21 was not used to install a factory or to rewrite the workflow.
 
 Harness, the runtime, and the outer policy:
 
