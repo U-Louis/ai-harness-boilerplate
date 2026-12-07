@@ -2,7 +2,7 @@
 
 What published practice still says about an agent harness when no language, framework, or product domain is assumed. A project adapts it by filling a constitution. The prompts, artifacts, and gates below are that digest.
 
-This file is outer policy for a coding agent that already has a loop. Each prompt in [§17](#17-prompt-contracts) is one job. A later prompt may read an earlier artifact. It must not redo that job. The same policy, drawn as four lines, is [workflow.md](workflow.md). That file adds no rule. The interview that fills a constitution for one product is [build-harness-prompt.md](build-harness-prompt.md). [build-harness-map.md](build-harness-map.md) draws that interview. Those files add no rule.
+This file is outer policy for a coding agent that already has a loop. Each prompt in [§17](#17-prompt-contracts) is one job. A later prompt may read an earlier artifact. It must not redo that job. The same policy, drawn as four lines, is [workflow.md](workflow.md). That file adds no rule. The basis for grilling those choices on one product is [build-harness-prompt.md](build-harness-prompt.md). [build-harness-map.md](build-harness-map.md) draws that basis. The two skills that use it only suggest. Those files add no rule.
 
 Detailed notes for the claims in this file live in `harness-sources/` (01 through 19). Notes 18 and 19, read 26 November 2026, are the securing and security-testing dossiers. Their bars were not carried into this file.
 

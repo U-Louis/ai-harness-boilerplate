@@ -1,28 +1,41 @@
-# Map of the build-harness prompt
+# Map of the harness grill
 
-The picture of [build-harness-prompt.md](build-harness-prompt.md). This file adds no rule. A box is a step the prompt already names. A field the user has not answered stays `unset`.
+The picture of [build-harness-prompt.md](build-harness-prompt.md). This file adds no rule. A box is a step the basis already names. A field the user has not answered stays `unset`.
 
-## The session
+## Two skills, one basis
 
-One interview, then a write, then a stop. The session asks one cluster and waits. Files appear only after the user says "write it".
+Both skills suggest. A turn is one decision, one suggestion, then a wait. Neither writes.
 
 ```mermaid
 flowchart TD
-  read["Read the digest, the workflow, and the factory note"] --> A
+  basis["build-harness-prompt.md"] --> new["new-harness"]
+  basis --> existing["existing-harness"]
+  new --> empty["No harness yet. Start at the glimpse"]
+  existing --> repo["Read the repository first"]
+  empty --> turn["One question and one suggestion"]
+  repo --> turn
+  turn --> wait["Wait"]
+  wait --> turn
+```
+
+## The order
+
+A new-project grill walks this order from an empty product. An existing-project grill reads the files, opens on the widest gap, then walks the same order. A choice the repository already records is a question about whether to keep it.
+
+```mermaid
+flowchart TD
+  read["Read the digest and the workflow"] --> A
   A["A · Glimpse"] --> B["B · Domain"]
   B --> C["C · Tech"]
   C --> D["D · Which lines run"]
-  D --> E["E · Dial, topics 1 to 17"]
+  D --> E["E · Dial, one topic"]
   E --> next{"Another topic remains"}
   next -->|yes| E
   next -->|no| F["F · Place each restriction"]
-  F --> said{"User says write it"}
-  said -->|no| F
-  said -->|yes| write["Write the seven artifacts into the product repo"]
-  write --> stop["Stop. List unset fields, stages that cannot start, and guides"]
+  F --> stop["Stop. List accepted decisions, unset fields, stages that cannot start, and guides"]
 ```
 
-A preset, if the user asks for one, is a proposal inside E. It fills a field only after that field is confirmed.
+A preset, if the user asks for one, is a suggestion inside E. One field is confirmed per turn. An unconfirmed field stays `unset`.
 
 ```mermaid
 flowchart LR
@@ -39,17 +52,19 @@ flowchart LR
 | Strict review | The supervised set, plus a different person on every AI-written change, and the forge forbids author approval and author merge | Every number |
 | Thin instructions | Invariants and fragile commands only. Compensations wait until the same miss repeats. Humans stay on the gates already confirmed in E | Any gate the user has not named |
 
-## What the session reads
+## What a grill reads
 
 ```mermaid
 flowchart LR
-  session["The session"] --> digest["Abstract-boilerplate.md · the reason for a rule"]
-  session --> lines["workflow.md · the same policy as four lines"]
-  session --> factory["21-operational-factory.md · empty slots, filled by the user"]
-  session --> note["Another harness-sources note, only when a choice depends on a claim in it"]
+  grill["The grill"] --> basis["build-harness-prompt.md · the shared basis"]
+  grill --> digest["Abstract-boilerplate.md · the reason for a rule"]
+  grill --> lines["workflow.md · the same policy as four lines"]
+  grill --> note["A harness-sources note, only when the suggestion depends on a claim in it"]
 ```
 
-The product supplies domain and stack through the answers. The session does not install a factory, a bundled workflow, a skill pack, or a scaffold, and it does not approve, merge, or deploy.
+`21-operational-factory.md` is the note for the line between a guide and a check.
+
+The product supplies domain and stack through the answers, and, on an existing repository, through the files. A missing file is `unset`. The grill does not install a factory, a bundled workflow, a skill pack, or a scaffold, and it does not approve, merge, or deploy. A request to write or apply the suggestion is answered by repeating the suggestion.
 
 ## Four knobs
 
@@ -69,11 +84,11 @@ flowchart TB
 
 ## The interview
 
-| Cluster | The session asks | It stops and waits when |
+| Cluster | The grill asks | It stops and waits when |
 | --- | --- | --- |
 | A · Glimpse | Actors, outcome, non-goals, constraints already known. No technology. | The answer is a framework used to skip the outcome. Unknowns stay questions. |
 | B · Domain | Mechanisms with one shape, data classes, irreversible edits. Invariants only where the user wants them enforced. | Accepted examples are the pin. A glossary is not. |
-| C · Tech | Language, framework, forge, boot, test, journey, secret scanner, where the trace lives. | A command is unknown. That command stays `unset`, and the session names the stage that cannot start. A detector's guess is not a choice. |
+| C · Tech | Language, framework, forge, boot, test, journey, secret scanner, where the trace lives. | A command is unknown. That command stays `unset`, and the suggestion names the stage that cannot start. A detector's guess is not a choice. |
 | D · Lines | Product, slice, bug, ship, as stops. | A small change would skip its spec, unless the user says that departure out loud. |
 | E · Dial | Four answers on each topic, in order, after the three ends are stated. | The answer is silence. "Does not look" is recorded as a departure. |
 | F · Placement | Each forbid and each ask-first, read back as a human gate, a forge rule, a sensor, or a guide. | This is the last question. A sensor with no command is absent, and the stage that needs it does not start. |
@@ -139,7 +154,7 @@ flowchart TB
   restrict --> place["F places forbid and ask-first"]
 ```
 
-A number without a measure, a place, and a fail is not a bar. The session invents no millisecond, page size, ceiling, level, line budget, or rate.
+A number without a measure, a place, and a fail is not a bar. The grill invents no millisecond, page size, ceiling, level, line budget, or rate.
 
 ```mermaid
 flowchart LR
@@ -154,27 +169,27 @@ flowchart LR
 
 ## Seventeen topics
 
-The order is the prompt's order. Where the prompt names a single stance, the other columns say so.
+The order is the basis order. Where the basis names a single stance, the other columns say so.
 
-| # | Topic | Digest stance the prompt states | Other ends the prompt offers | Unset, or a departure |
+| # | Topic | Digest stance the basis states | Other ends the basis offers | Unset, or a departure |
 | --- | --- | --- | --- | --- |
 | 1 | Intent | A person accepts worth-building and the non-goals | An intake agent decides | Skipping it builds the wrong product |
 | 2 | Spec and oracles | A person freezes done-means, seams, and expected values before code. A small change still has a spec. An open question is not an acceptance | The agent accepts its own recommended answers, or a docs change skips the spec. Stricter: a guess that moves authorization, a data class, or a budget returns to the person | Skipping the spec on a small change, said out loud |
-| 3 | Plan | Name the existing mechanism, the blockers, and a cut through every layer the slice touches. A one-layer feature cut fails | The implementer revises the approach while coding | The prompt names no stricter end |
+| 3 | Plan | Name the existing mechanism, the blockers, and a cut through every layer the slice touches. A one-layer feature cut fails | The implementer revises the approach while coding | The basis names no stricter end |
 | 4 | Who sets the pass | A fresh session, with no author transcript, after the journey matches the frozen steps. The author leaves `passes` false | The coding agent sets it after driving the interface | A green suite whose reproduction never ran. Tests written while looking at the faulty code |
-| 5 | Evidence | The frozen example still holds, and a small rule change fails it. A deletion-only red test does not count. Green complexity scores do not prove the spec | The prompt names no other end | The prompt names no unset token. A deletion-only red test does not fill the evidence |
-| 6 | Routing posture | `read` or `metrics`. Both refuse the author's merge. An agent's approval is not a person's | Looser: low-risk changes merge with no extra human and the prompter counts, or agents squash-merge. Stricter: a different person reviews every AI-written change, and the forge forbids author approval and author merge | `unset` does not merge. The session says which published end the pick fails |
+| 5 | Evidence | The frozen example still holds, and a small rule change fails it. A deletion-only red test does not count. Green complexity scores do not prove the spec | The basis names no other end | The basis names no unset token. A deletion-only red test does not fill the evidence |
+| 6 | Routing posture | `read` or `metrics`. Both refuse the author's merge. An agent's approval is not a person's | Looser: low-risk changes merge with no extra human and the prompter counts, or agents squash-merge. Stricter: a different person reviews every AI-written change, and the forge forbids author approval and author merge | `unset` does not merge. The suggestion says which published end the pick fails |
 | 7 | Risk classes | Authentication and authorization; value, quotas, or irreversible user data; stored shape and migrations; oracles, linters, or the pipeline; a slice no check covers; production promotion | The user may add a row | A dropped row |
-| 8 | Complexity | `crap` or `cognitive`, plus a ceiling the user names | Report cyclomatic complexity, CRAP, and cognitive complexity | `unset` blocks on neither score. The session installs no ceiling |
+| 8 | Complexity | `crap` or `cognitive`, plus a ceiling the user names | Report cyclomatic complexity, CRAP, and cognitive complexity | `unset` blocks on neither score. The grill installs no ceiling |
 | 9 | Security | Three triggers if kept: every change; a critical-path diff, with one allow and one deny; once at release, the requirement set at the level the user names | Professional review reserved for a named surface | The level stays `unset` until named. A level the pipeline will not run is not claimed |
-| 10 | Capacity, reliability, privacy, operability | Each bar is on, or `unset` | The prompt names no competing end | Latency without the five fields, or without a trace the agent can query, is not a gate. Privacy without return, logging, retention, and access stays `unset` |
+| 10 | Capacity, reliability, privacy, operability | Each bar is on, or `unset` | The basis names no competing end | Latency without the five fields, or without a trace the agent can query, is not a gate. Privacy without return, logging, retention, and access stays `unset` |
 | 11 | Review | Several read-only lenses on one frozen diff. A standards list and a spec list, kept apart. A finding cites a line | One reviewer, or review until agents are satisfied | Author and judge in one session |
 | 12 | Retry | Two send-backs. The third goes to the person with the spec, the diff, and the failures | Three attempts then raise. Two CI runs then a person. A security-sensitive red check stops at a comment | Unbounded retry |
 | 13 | Merge and promote | Who may merge, by the forge if the user wants the ban to be real. Promote stays a person until a canary and a rehearsed rollback exist | The first production exposure is the one the user records | The agent's button on the forge, offered as the posture |
 | 14 | Unattended starts | None, or a subset of: a person with write access assigns or mentions; a clock already in the decision log; a failed check | A recorded exception that names the one branch a model job may push | A second agent's label. A model job holding the token that writes issues, reviews, or the default branch. A secret-bearing workflow that does not wait for a person who did not write the triggering text |
 | 15 | Cleanup | A scheduled gardener. Behavior unchanged. Not auto-merged | Small refactor pull requests auto-merge | A behavior change that stays inside the cleanup. It re-enters as a feature |
 | 16 | Instructions over time | `instruction-model` named, or `unset`. Compensations are dated and removed when the model changes. Invariants, frozen oracles, and fragile commands stay | A repeated miss becomes a check, or a judgement in the reviewer file | The constitution pasted into the always-loaded file. That file stays a short map into `docs/` |
-| 17 | Signals the user will read | Slice resolution, two-week line churn, defects found after production, time at the spec gate, attempts to weaken an accepted example, verifier rejects where the author's tests were already green | The prompt names no second scoreboard | Lines of code, prompt count, or a green suite, if the user explicitly chooses that departure |
+| 17 | Signals the user will read | Slice resolution, two-week line churn, defects found after production, time at the spec gate, attempts to weaken an accepted example, verifier rejects where the author's tests were already green | The basis names no second scoreboard | Lines of code, prompt count, or a green suite, if the user explicitly chooses that departure |
 
 `read` means a person other than the author reads the diff, including the tests, on a risk class, when nobody can name the blind spot, and on a sample of evidence-only merges. `metrics` means that person reads the evidence and play-tests the running system, and does not read the agent diff.
 
@@ -191,19 +206,19 @@ flowchart TD
 
 The failure text of a sensor says how to comply. A message that only says a violation was detected leaves that sensor absent.
 
-## What write produces
+## What a suggestion may name
 
-Into the product repo, or a folder the user names. Into this boilerplate only when the user points the session here.
+Naming a file does not create it. The suggestion says which decision would land there.
 
 ```mermaid
 flowchart TD
-  write["write it"] --> c["docs/constitution.md · every field present or unset"]
-  write --> a["AGENTS.md · a short map, pointers only"]
-  write --> t["docs/architecture.md, security.md, reliability.md · decisions only"]
-  write --> h["docs/harness-card.md · the operating card"]
-  write --> d["docs/departures.md · each pick against the digest"]
-  write --> p["One prompt contract per role kept · one purpose each"]
-  write --> s["Sensors · command, version pin if given, remedy sentence"]
+  suggestion["The suggestion"] --> c["docs/constitution.md · a value they gave, or unset, and the consequence"]
+  suggestion --> a["AGENTS.md · a short map, pointers only"]
+  suggestion --> t["docs/architecture.md, security.md, reliability.md · decisions only"]
+  suggestion --> h["docs/harness-card.md · the operating card"]
+  suggestion --> d["docs/departures.md · each pick against the digest"]
+  suggestion --> p["One prompt contract per role kept · one purpose each"]
+  suggestion --> s["A sensor · command, version pin if given, remedy sentence"]
 ```
 
 Constitution fields, each a value the user gave or the token `unset`: `complexity-score`, `complexity-ceiling`, `complexity-tools`, `diff-posture`, `instruction-model`, `asvs-level`, `secret-scan-command`, the five latency fields, page size, payload, timeout, rate, near-duplicate handling, the `AGENTS.md` line budget, code owners, the one-mechanism list, the risk-class list, the retry cap, unattended starts, merge identity, promote identity.
@@ -214,15 +229,15 @@ The operating card carries, in the user's words: what is being built, the edges 
 
 `docs/departures.md` records the topic, the pick, and the failure mode it reopens or closes, including the AISVS comparison when a different person does not review every change.
 
-Numbers the session leaves untouched, wherever they appeared as anecdotes: 800, 2000, 6, 8, 10, 12, 30, 0.82.
+Numbers the grill leaves untouched, wherever they appeared as anecdotes: 800, 2000, 6, 8, 10, 12, 30, 0.82.
 
-## Where the session stops
+## Where a grill stops
 
 ```mermaid
 flowchart TD
-  done["Artifacts written"] --> list["List files, unset fields, stages that cannot start, guides that are only guides"]
+  last["Last suggestion"] --> list["List accepted decisions, unset fields, stages that cannot start, guides that are only guides"]
   list --> halt["Stop"]
-  halt --> nofeature["No feature opened"]
+  halt --> nofile["No file written"]
   halt --> noscaffold["No scaffold"]
   halt --> nonumber["No anecdote copied into an unset field"]
 ```

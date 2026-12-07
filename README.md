@@ -5,7 +5,7 @@ A foundation for building an AI harness. An abstract approach, independent of an
 ## Abstract boilerplate
 
 ### A harness is an empty bag that cannot stand upright
-The first assumption is that a harness cannot be effective unless it knows what it is supposed to harness: a domain, with its specifications and use cases; an implementation, with its technologies, constraints, and physical and financial limits; and, finally, a confrontation with real developers, real data, and ultimately real users. An empty bag cannot stand upright. Starting from that, what can we still find that remains relevant to any project? How can we determine the outlines of this bag? This folder is an attempt to bring together the state of the art on that question. To fill a harness for one product from the choices left open, use [build-harness-prompt.md](<Abstract boilerplate/build-harness-prompt.md>). The picture of that interview is [build-harness-map.md](<Abstract boilerplate/build-harness-map.md>). Neither file adds a recommendation.
+The first assumption is that a harness cannot be effective unless it knows what it is supposed to harness: a domain, with its specifications and use cases; an implementation, with its technologies, constraints, and physical and financial limits; and, finally, a confrontation with real developers, real data, and ultimately real users. An empty bag cannot stand upright. Starting from that, what can we still find that remains relevant to any project? How can we determine the outlines of this bag? This folder is an attempt to bring together the state of the art on that question.
 
 ### The main variable is the human
 The second assumption is that the paradigm has shifted. We moved from a human workflow into which we injected more or less AI, to an AI workflow into which we inject more or less of the human. So, first: how much of the human do we want to inject? And then: where do we want it? For this folder, we will pick a side. Let us treat AI-written code as a new step of abstraction, comparable to the move from assembly to higher-level programming languages (Uncle Bob's take). In that case, we developers — code writers? engineers? — are left with guiding the AI and making sure it does the job well. That is it. Well, actually, that is still a lot, right? The main variable is the human.
@@ -20,3 +20,17 @@ Say we do not read the code anymore. We used to have automated tests to prevent 
 
 ### On - oh boy... - security : a serious leap of faith
 We used to put serious work into security. What AI is asking from us now, or is us asking it, is some kind of leap of faith. When it comes to securing the app it is indeed scarier than for the usual domain feature or refactor topics and such. So the ideas are : integrate the security first prerogative into the harness. Fingers crossed. And then, use ai to perform analysis and pentests. Again, fingers crossed. I guess, this is business as usual but with a super-tool, so... to say so, putting some serious work into the leap of faith. A serious leap of faith. What would be the alternatives ? When it comes to security, the first rule is to let professionals handle it, which I'm not, and neither is my AI, so... I'll leave this one to you.
+
+### 
+
+## Practical tools
+
+The shared basis is [build-harness-prompt.md](<Abstract boilerplate/build-harness-prompt.md>). The picture of that basis is [build-harness-map.md](<Abstract boilerplate/build-harness-map.md>).
+
+### New project
+
+[new-harness](.cursor/skills/new-harness/SKILL.md) asks the open choices for a product that has no harness yet.
+
+### Improve an existing project
+
+[existing-harness](.cursor/skills/existing-harness/SKILL.md) reads the repository and suggests one improvement at a time.
