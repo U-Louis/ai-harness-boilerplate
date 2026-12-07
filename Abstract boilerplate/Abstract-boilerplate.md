@@ -4,7 +4,7 @@ What published practice still says about an agent harness when no language, fram
 
 This file is outer policy for a coding agent that already has a loop. Each prompt in [§17](#17-prompt-contracts) is one job. A later prompt may read an earlier artifact. It must not redo that job. The same policy, drawn as four lines, is [workflow.md](workflow.md). That file adds no rule. The basis for grilling those choices on one product is [build-harness-prompt.md](build-harness-prompt.md). [build-harness-map.md](build-harness-map.md) draws that basis. The two skills that use it only suggest. Those files add no rule.
 
-Detailed notes for the claims in this file live in `harness-sources/` (01 through 19). Notes 18 and 19, read 26 November 2026, are the securing and security-testing dossiers. Their bars were not carried into this file.
+Detailed notes for the claims in this file live in `harness-sources/` (01 through 19). Notes 18 and 19, read 26 November 2026, are the securing and security-testing dossiers. Their bars were not carried into this file. Notes 20 through 23 were not carried into this file either. Note 23, read 7 December 2026, is the domain watch.
 
 ---
 
@@ -1474,7 +1474,7 @@ Also refused, with the reasons in the source note: a reviewer that commits, a re
 
 ## 22. Sources
 
-Primary pages used for the rules above. The notes in `harness-sources/` (01 through 22) are the check for conflicts, second-hand pages, and claims that were not carried into this file. Notes 18 and 19 were not used to rewrite §10. Note 20 was not used to add a glossary to §6. Note 21 was not used to install a factory or to rewrite the workflow. Note 22 was not used to add a stack-currency gate or to grant a bot the merge.
+Primary pages used for the rules above. The notes in `harness-sources/` (01 through 23) are the check for conflicts, second-hand pages, and claims that were not carried into this file. Notes 18 and 19 were not used to rewrite §10. Note 20 was not used to add a glossary to §6. Note 21 was not used to install a factory or to rewrite the workflow. Note 22 was not used to add a stack-currency gate or to grant a bot the merge. Note 23 was not used to add a domain watch to Observe or to start a fetch.
 
 Harness, the runtime, and the outer policy:
 
