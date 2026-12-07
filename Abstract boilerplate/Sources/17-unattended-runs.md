@@ -1,6 +1,6 @@
 # Unattended runs on a forge
 
-Source dossier. Research date: 3 November 2026. Read against [§21](../Abstract-boilerplate.md) of `Abstract-boilerplate.md`. That section was written from this note.
+Source dossier. Research date: 3 November 2026. Read against [§21](<../Digest/Abstract-boilerplate.md>) of `Abstract-boilerplate.md`. That section was written from this note.
 
 `14-matt-pocock.md` stopped on 27 October 2026 and did not read `skills/in-progress`. The factory skill below is later. Where a skill file and a course page disagree, the skill file wins. Where a vendor page and a retelling disagree, the vendor page fetched on this date wins.
 

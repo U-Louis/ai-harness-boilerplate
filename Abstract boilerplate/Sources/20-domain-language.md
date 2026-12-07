@@ -1,6 +1,6 @@
 # How a domain language is kept
 
-Source dossier. Research date: 30 November 2026. The agent question — what these artifacts change in the efficiency, robustness, and correctness of a coding agent — was set against the sources on 4 December 2026, in [Perspective](#perspective-efficiency-robustness-correctness). Read against [§6](../Abstract-boilerplate.md) of `Abstract-boilerplate.md` and against `14-matt-pocock.md`. The digest was not rewritten from this note. The October note on Pocock was not rewritten. Skill files it already quoted were read again on 30 November 2026; the delta is in the Pocock section.
+Source dossier. Research date: 30 November 2026. The agent question — what these artifacts change in the efficiency, robustness, and correctness of a coding agent — was set against the sources on 4 December 2026, in [Perspective](#perspective-efficiency-robustness-correctness). Read against [§6](<../Digest/Abstract-boilerplate.md>) of `Abstract-boilerplate.md` and against `14-matt-pocock.md`. The digest was not rewritten from this note. The October note on Pocock was not rewritten. Skill files it already quoted were read again on 30 November 2026; the delta is in the Pocock section.
 
 Pages below were fetched in full unless a claim is marked as a table of contents, a public pattern page that points at an unread book, or an already-digested note. “Primary” means the person or organization that owns the practice wrote the page.
 
@@ -230,7 +230,7 @@ The October note’s conflicts table still stands on the spec, the seams, and th
 
 ## Perspective: efficiency, robustness, correctness
 
-Set on 4 December 2026 against the sources above, and against the failure rows in [§3](../Abstract-boilerplate.md). Inference. Pocock’s docs page records that a term and its plain-English expansion may get the same result from the model, and he publishes no count. Gloaguen et al. measured always-loaded instruction files, not glossaries. The cells are why a run changes. They are not a measured speedup or a measured accuracy gain.
+Set on 4 December 2026 against the sources above, and against the failure rows in [§3](<../Digest/Abstract-boilerplate.md>). Inference. Pocock’s docs page records that a term and its plain-English expansion may get the same result from the model, and he publishes no count. Gloaguen et al. measured always-loaded instruction files, not glossaries. The cells are why a run changes. They are not a measured speedup or a measured accuracy gain.
 
 A coding agent loses a domain in three ways these artifacts can touch. It spends the window re-deciding a word. It carries one context’s meaning into another context, or a second synonym into the next session. It treats a short definition as permission to invent the behavior. Efficiency, robustness, and correctness are those three, and each source covers a different cell.
 

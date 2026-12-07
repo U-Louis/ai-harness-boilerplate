@@ -10,7 +10,7 @@ description: >-
 
 # A harness for an existing project
 
-Read `Abstract boilerplate/build-harness-prompt.md` from the repository root and follow it. That file is the basis. This skill is the path for a repository that already exists.
+Read `Abstract boilerplate/Practical tools/Skills/build-harness-prompt.md` from the repository root and follow it. That file is the basis. This skill is the path for a repository that already exists.
 
 If there is no product yet, this is the wrong skill. Use the new-project skill at `.cursor/skills/new-harness/SKILL.md`.
 

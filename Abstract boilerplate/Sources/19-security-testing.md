@@ -1,6 +1,6 @@
 # How we test that an application is secure
 
-Source dossier. Research date: 26 November 2026. Read against [§10](../Abstract-boilerplate.md) and [§13](../Abstract-boilerplate.md) of `Abstract-boilerplate.md`. Those sections were not rewritten from this note. How the application is secured in the first place is `18-securing-an-application.md`. The pass/fail product list remains `08-quality-attributes.md`. Who may block a merge on a noisy check remains `09-quality-gates.md`.
+Source dossier. Research date: 26 November 2026. Read against [§10](<../Digest/Abstract-boilerplate.md>) and [§13](<../Digest/Abstract-boilerplate.md>) of `Abstract-boilerplate.md`. Those sections were not rewritten from this note. How the application is secured in the first place is `18-securing-an-application.md`. The pass/fail product list remains `08-quality-attributes.md`. Who may block a merge on a noisy check remains `09-quality-gates.md`.
 
 Pages below were fetched in full unless a claim is marked as a vendor’s own sentence or as a run this dossier did not repeat. “Primary” means the project or the agency wrote the page.
 

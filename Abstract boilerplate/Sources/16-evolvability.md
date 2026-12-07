@@ -1,6 +1,6 @@
 # Evolvability of the harness
 
-Source dossier. Research date: 27 October 2026. Read against [§19](../Abstract-boilerplate.md) of `Abstract-boilerplate.md`.
+Source dossier. Research date: 27 October 2026. Read against [§19](<../Digest/Abstract-boilerplate.md>) of `Abstract-boilerplate.md`.
 
 The question was how to keep the harness easy to change as models change, including two leads: a sentence remembered as Fabien Potencier’s, that a prompt from a few months ago is worth revisiting because newer models are smarter and a more detailed prompt can constrain them; and a person, remembered as possibly ex-Google, who said that for the best models the strategy is not to harness at all and to let the model figure out what to do.
 

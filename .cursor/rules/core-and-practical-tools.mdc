@@ -1,0 +1,29 @@
+---
+description: When the abstract boilerplate core changes, update Practical tools in the same pass
+globs: Abstract boilerplate/Digest/**/*.md,Abstract boilerplate/Sources/**/*.md
+alwaysApply: false
+---
+
+# Core and Practical tools stay together
+
+The core is `Abstract boilerplate/Digest/Abstract-boilerplate.md` and the notes in `Abstract boilerplate/Sources/`. Practical tools draw that core. They add no rule of their own.
+
+- `Abstract boilerplate/Practical tools/workflow.md` draws the digest as four lines.
+- `Abstract boilerplate/Practical tools/Skills/build-harness-prompt.md` is the grill basis.
+- `Abstract boilerplate/Practical tools/Skills/build-harness-map.md` is the picture of that basis.
+
+A note that leaves the digest unrewritten still has questions. Put those questions in the grill basis in the same pass. Add a workflow stage only when the note adds a line. Notes 22, 23, and 24 do not.
+
+## In the same pass
+
+1. Name the note under "What the session reads" and "What a grill reads". The folder is `Sources/`.
+2. A new dial topic goes at the end of cluster E. Do not renumber a topic the basis already asks. State the digest stance, the looser published end, and the stricter published end, and what `unset` does. Add the same row to the map's topic table, and bump the count in the heading.
+3. If a cluster already collects the candidates, add one sentence there and point at the new dial number.
+4. Add any constitution field to both files, with the consequence of `unset`.
+5. Keep the note's refusal in the same sentence the note uses. A domain watch is not Observe. A design system is not a workflow line. A stack watch is not a workflow line, and it does not grant a bot the merge.
+
+Do not install a number, a vendor, a command, or a default the note refused. Fix links that still say `harness-sources/` or that point at a file beside the digest.
+
+## Example
+
+`22-stack-currency.md` is dial topic 20, pointed at from cluster C. `supported-products` unset means the horizon check does not start. The clock notices. A person merges. Workflow stays four lines. Domain watch stayed topic 18. The design system stayed topic 19.

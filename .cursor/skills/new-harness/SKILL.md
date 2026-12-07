@@ -10,7 +10,7 @@ description: >-
 
 # A harness for a new product
 
-Read `Abstract boilerplate/build-harness-prompt.md` from the repository root and follow it. That file is the basis. This skill is the empty-product path.
+Read `Abstract boilerplate/Practical tools/Skills/build-harness-prompt.md` from the repository root and follow it. That file is the basis. This skill is the empty-product path.
 
 The product has no harness yet. If the user points at a repository that already has code, docs, or CI and asks what to improve, this is the wrong skill. Use the existing-project skill at `.cursor/skills/existing-harness/SKILL.md`.
 

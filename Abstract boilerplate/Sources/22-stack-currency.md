@@ -1,6 +1,6 @@
 # Stack currency
 
-Source dossier. Research date: 7 December 2026. Read against the gardener in [Abstract-boilerplate.md](../Abstract-boilerplate.md), the named-dependency rule in §10, the trusted-robot sentence in §14, and `19-security-testing.md`. The digest was not rewritten from this note. Advisory matching, KEV, EPSS, and the SBOM register stay in note 19. This note is the standing watch around them: support horizon, deprecation, abandonment, and the question of a better package.
+Source dossier. Research date: 7 December 2026. Read against the gardener in [Abstract-boilerplate.md](<../Digest/Abstract-boilerplate.md>), the named-dependency rule in §10, the trusted-robot sentence in §14, and `19-security-testing.md`. The digest was not rewritten from this note. Advisory matching, KEV, EPSS, and the SBOM register stay in note 19. This note is the standing watch around them: support horizon, deprecation, abandonment, and the question of a better package. The question sits in the grill basis as dial topic 20.
 
 Pages below were fetched in full unless a claim is marked as an API sample or as an already-digested note. “Primary” means the organization that owns the practice wrote the page.
 
@@ -178,6 +178,12 @@ On the dial, the suggestion that matches the pages and the request is:
 The looser end’s failure mode is a break that SemVer called a patch, or a release that was unpublished inside the cooldown window, landing with no person. The stricter end’s failure mode is a known fix sitting in a checkbox nobody opens. The middle, which is the suggestion, spends the person on the merge and spends the clock on the noticing.
 
 A twice-yearly reading of question 4 is Thoughtworks’ meeting, not a number this note copies into a field. The decision log is where a date would be written before that session is allowed to start. Until a date is written, the replacement brief does not start on its own. The advisory clock and the updater clock do, because those are the watches `RV.1` and the updater docs already describe, and they emit a pull request or a row rather than a redesign.
+
+## What the grill asks
+
+Cluster C records the product cycles, the way it records the framework. Each product id and the field that fails are named by the person, or they stay `unset`. A detector’s guess about the runtime is not that list. While `supported-products` is unset, the horizon check does not start, and the release does not claim that the stack is on supported versions.
+
+Topic 20 asks the dial. The digest stance, the looser end, and the stricter end are the suggestion above. A cooldown, an abandonment threshold, and a patch window stay `unset` until that person names them. This watch is not a workflow line.
 
 ## Conflicts
 

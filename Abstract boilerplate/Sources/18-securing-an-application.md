@@ -1,6 +1,6 @@
 # How an application is secured
 
-Source dossier. Research date: 26 November 2026. Read against [§10](../Abstract-boilerplate.md) of `Abstract-boilerplate.md`. The bars in that section were not rewritten from this note. How those bars are tested is `19-security-testing.md`.
+Source dossier. Research date: 26 November 2026. Read against [§10](<../Digest/Abstract-boilerplate.md>) of `Abstract-boilerplate.md`. The bars in that section were not rewritten from this note. How those bars are tested is `19-security-testing.md`.
 
 Pages below were fetched in full unless a claim is marked as an indexed extract or an auto-transcript. “Primary” means the organization that owns the practice wrote the page.
 

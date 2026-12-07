@@ -2,9 +2,9 @@
 
 What published practice still says about an agent harness when no language, framework, or product domain is assumed. A project adapts it by filling a constitution. The prompts, artifacts, and gates below are that digest.
 
-This file is outer policy for a coding agent that already has a loop. Each prompt in [§17](#17-prompt-contracts) is one job. A later prompt may read an earlier artifact. It must not redo that job. The same policy, drawn as four sets of skills, is [workflow.md](<../Practical tools/workflow.md>). That file adds no rule. The basis for grilling those choices on one product is [build-harness-prompt.md](build-harness-prompt.md). [build-harness-map.md](build-harness-map.md) draws that basis. The two skills that use it only suggest. Those files add no rule.
+This file is outer policy for a coding agent that already has a loop. Each prompt in [§17](#17-prompt-contracts) is one job. A later prompt may read an earlier artifact. It must not redo that job. The same policy, drawn as four sets of skills, is [workflow.md](<../Practical tools/workflow.md>). That file adds no rule. The basis for grilling those choices on one product is [build-harness-prompt.md](<../Practical tools/Skills/build-harness-prompt.md>). [build-harness-map.md](<../Practical tools/Skills/build-harness-map.md>) draws that basis. The two skills that use it only suggest. Those files add no rule.
 
-Detailed notes for the claims in this file live in `harness-sources/` (01 through 19). Notes 18 and 19, read 26 November 2026, are the securing and security-testing dossiers. Their bars were not carried into this file. Notes 20 through 24 were not carried into this file either. Note 23, read 7 December 2026, is the domain watch. Note 24, read 7 December 2026, is the design system. The questions they support are in the grill basis.
+Detailed notes for the claims in this file live in `Sources/` (01 through 19). Notes 18 and 19, read 26 November 2026, are the securing and security-testing dossiers. Their bars were not carried into this file. Notes 20 through 24 were not carried into this file either. Note 22, read 7 December 2026, is the stack currency. Note 23, read 7 December 2026, is the domain watch. Note 24, read 7 December 2026, is the design system. The questions they support are in the grill basis.
 
 ---
 
@@ -26,7 +26,7 @@ The three-way split of prompt, context, and harness into one turn, one session, 
 
 Published claims stay in one list, with the page named on each item. Where those pages leave the rule unsettled, this digest records the choice and does not close it.
 
-Detailed notes, conflicts, and pages that were checked and not used are in `harness-sources/`.
+Detailed notes, conflicts, and pages that were checked and not used are in `Sources/`.
 
 ### Taken from published practice
 
@@ -704,7 +704,7 @@ The implementer’s green self-check is this feedback loop. It is not yet the me
 
 The constitution names which complexity score blocks. Until it names one, the check reports cyclomatic complexity, CRAP, and cognitive complexity, and neither score blocks.
 
-Cyclomatic complexity is the path count: one plus the decision points in a function. It is the score that keeps a function easy for an agent to follow. CRAP mixes that count with coverage. The formula is CC² × (1 − coverage)³ + CC (Alberto Savoia, October 2007, <https://www.artima.com/weblogs/viewpost.jsp?thread=215899>). At full coverage the score equals the path count. Below full coverage the score rises, so an untested branch fails even when the path count is small. Cognitive complexity is a different score, for how hard the control flow is for a person to follow (G. Ann Campbell, Sonar, 7 December 2016, <https://www.sonarsource.com/blog/cognitive-complexity-because-testability-understandability/>). Both are valid. The constitution picks one, and names the ceiling, the way it names a latency bar. Spoken CRAP ceilings moved, so this digest installs none: about six paths for an agent-facing function, and CRAP ceilings that include below 6, maybe 8, and later 12 (Robert C. Martin, 19 June 2026, <https://x.com/unclebobmartin/status/2067935532580024741>; 22 July 2026, <https://www.youtube.com/watch?v=RxxxGkFIUJ0>; 19 August 2026, <https://www.youtube.com/watch?v=zcLPGC-tvgk>; 24 September 2026, <https://www.youtube.com/watch?v=5kCISBJwoZo>). A ceiling of 10 stays unused. The 2007 page’s line of 30 is not the ceiling. The check on those numbers is `harness-sources/15-uncle-bob.md`.
+Cyclomatic complexity is the path count: one plus the decision points in a function. It is the score that keeps a function easy for an agent to follow. CRAP mixes that count with coverage. The formula is CC² × (1 − coverage)³ + CC (Alberto Savoia, October 2007, <https://www.artima.com/weblogs/viewpost.jsp?thread=215899>). At full coverage the score equals the path count. Below full coverage the score rises, so an untested branch fails even when the path count is small. Cognitive complexity is a different score, for how hard the control flow is for a person to follow (G. Ann Campbell, Sonar, 7 December 2016, <https://www.sonarsource.com/blog/cognitive-complexity-because-testability-understandability/>). Both are valid. The constitution picks one, and names the ceiling, the way it names a latency bar. Spoken CRAP ceilings moved, so this digest installs none: about six paths for an agent-facing function, and CRAP ceilings that include below 6, maybe 8, and later 12 (Robert C. Martin, 19 June 2026, <https://x.com/unclebobmartin/status/2067935532580024741>; 22 July 2026, <https://www.youtube.com/watch?v=RxxxGkFIUJ0>; 19 August 2026, <https://www.youtube.com/watch?v=zcLPGC-tvgk>; 24 September 2026, <https://www.youtube.com/watch?v=5kCISBJwoZo>). A ceiling of 10 stays unused. The 2007 page’s line of 30 is not the ceiling. The check on those numbers is `Sources/15-uncle-bob.md`.
 
 These checks run in the implementer’s self-check. Green scores do not prove the spec, and they do not decide the routing posture. Under Read, a person still reads as [§12](#12-review-how-when-by-whom) says. Under Metrics, the person reads the evidence and play-tests the system. The pinned re-run is the merge gate. The implementer is not on the bypass list. The verifier does not treat a green score as the oracle. The steward still does G3, and G4 applies the posture the constitution named.
 
@@ -1412,7 +1412,7 @@ This pass is the steward’s. It is the review row in [§12](#12-review-how-when
 
 The steward lists the compensatory lines, removes them, and re-runs the gate each line names. A procedural line that names no gate comes out. A gate that stays green means the line stays out. The decision log records the model, the line, and the signal. A miss that repeats is written back, dated to the new model, or it becomes a check a program can run ([§4](#4-design-principles), principle 10). Invariants and reviewer judgements stay off that list. Cherny’s warning about capability evals applies to a benchmark the model has saturated. A frozen example, and an allow case and a deny case, stay in force across that saturation.
 
-Conflicts, the pages where the Potencier sentence was looked for, and the studies that were read and not used as a rule, are in `harness-sources/16-evolvability.md`.
+Conflicts, the pages where the Potencier sentence was looked for, and the studies that were read and not used as a rule, are in `Sources/16-evolvability.md`.
 
 ---
 
@@ -1434,7 +1434,7 @@ Read these bounds before treating a rule in this file as a settled result from a
 
 ## 21. Unattended runs
 
-A session in [§8](#8-inner-loop-every-module-every-slice) starts because a person opened it on a valid artifact. An unattended run starts because a forge event, a clock, or a failed check fired, on a machine that does not keep the previous chat. Pocock calls that arrangement a software factory (dictionary, 24 September 2026; skill, 31 October 2026). GitHub calls it a cloud agent or an agentic workflow. GitLab calls it a flow. Stripe calls it a minion. The controls below are the ones those pages publish. The name is not a control. Conflicts and the pages that were not carried are in `harness-sources/17-unattended-runs.md`.
+A session in [§8](#8-inner-loop-every-module-every-slice) starts because a person opened it on a valid artifact. An unattended run starts because a forge event, a clock, or a failed check fired, on a machine that does not keep the previous chat. Pocock calls that arrangement a software factory (dictionary, 24 September 2026; skill, 31 October 2026). GitHub calls it a cloud agent or an agentic workflow. GitLab calls it a flow. Stripe calls it a minion. The controls below are the ones those pages publish. The name is not a control. Conflicts and the pages that were not carried are in `Sources/17-unattended-runs.md`.
 
 ### What may start a run
 
@@ -1474,7 +1474,7 @@ Also refused, with the reasons in the source note: a reviewer that commits, a re
 
 ## 22. Sources
 
-Primary pages used for the rules above. The notes in `harness-sources/` (01 through 24) are the check for conflicts, second-hand pages, and claims that were not carried into this file. Notes 18 and 19 were not used to rewrite §10. Note 20 was not used to add a glossary to §6. Note 21 was not used to install a factory or to rewrite the workflow. Note 22 was not used to add a stack-currency gate or to grant a bot the merge. Note 23 was not used to add a domain watch to Observe or to start a fetch. Note 24 was not used to add a visual gate or to install a design system.
+Primary pages used for the rules above. The notes in `Sources/` (01 through 24) are the check for conflicts, second-hand pages, and claims that were not carried into this file. Notes 18 and 19 were not used to rewrite §10. Note 20 was not used to add a glossary to §6. Note 21 was not used to install a factory or to rewrite the workflow. Note 22 was not used to add a stack-currency gate or to grant a bot the merge. Note 23 was not used to add a domain watch to Observe or to start a fetch. Note 24 was not used to add a visual gate or to install a design system.
 
 Harness, the runtime, and the outer policy:
 
@@ -1486,7 +1486,7 @@ Harness, the runtime, and the outer policy:
 - Mitchell Hashimoto, “My AI Adoption Journey,” 5 February 2026. <https://mitchellh.com/writing/my-ai-adoption-journey>
 - Anthropic, “Building multi-agent systems: when and how to use them,” 23 January 2026. <https://claude.com/blog/building-multi-agent-systems-when-and-how-to-use-them>
 
-Evolvability of the instructions. Conflicts, the Potencier pages that were checked, and the studies not used as a rule are in `harness-sources/16-evolvability.md`.
+Evolvability of the instructions. Conflicts, the Potencier pages that were checked, and the studies not used as a rule are in `Sources/16-evolvability.md`.
 
 - Boris Cherny, Y Combinator Startup School, 27 July 2026. Transcript: <https://www.ycrootaccess.com/p/boris-cherny-building-claude-code>
 - Gergely Orosz, “How Claude Code is built,” 23 September 2025. <https://newsletter.pragmaticengineer.com/p/how-claude-code-is-built>
@@ -1534,7 +1534,7 @@ Artifacts, workflow, modules:
 - Anthropic, dynamic workflows in Claude Code, engineering post 2 June 2026. <https://claude.com/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code>
 - Claude Code, code review. <https://code.claude.com/docs/en/code-review>
 
-Attributes, gates, tests, CI, measurement. How an application is secured, and how that is tested, are `harness-sources/18-securing-an-application.md` and `harness-sources/19-security-testing.md` (26 November 2026). Those notes do not change the security bars below.
+Attributes, gates, tests, CI, measurement. How an application is secured, and how that is tested, are `Sources/18-securing-an-application.md` and `Sources/19-security-testing.md` (26 November 2026). Those notes do not change the security bars below.
 
 - OWASP ASVS. <https://asvs.dev/>
 - OWASP API Security Top 10, 2023, unrestricted resource consumption. <https://owasp.org/API-Security/editions/2023/en/0xa4-unrestricted-resource-consumption/>
@@ -1561,7 +1561,7 @@ Attributes, gates, tests, CI, measurement. How an application is secured, and ho
 - GitClear, “AI Copilot Code Quality,” February 2025. <https://www.gitclear.com/ai_assistant_code_quality_2025_research/>
 - Stripe, “Minions,” parts 1 and 2. <https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents>
 
-Change-risk score, mutation, dependencies, and near-duplicates. Ceilings that moved, and numbers that were not installed, are checked in `harness-sources/15-uncle-bob.md`.
+Change-risk score, mutation, dependencies, and near-duplicates. Ceilings that moved, and numbers that were not installed, are checked in `Sources/15-uncle-bob.md`.
 
 - Robert C. Martin, post of 14 April 2026, as quoted by Jan Giacomelli, “Is Clean Code Dead?,” 12 August 2026. <https://jangiacomelli.com/blog/is-clean-code-dead/>
 - Robert C. Martin, thread of 20 April 2026. <https://x.com/unclebobmartin/status/2046206145597972849>
@@ -1583,7 +1583,7 @@ Change-risk score, mutation, dependencies, and near-duplicates. Ceilings that mo
 - Alberto Savoia, CRAP formula, October 2007. <https://www.artima.com/weblogs/viewpost.jsp?thread=215899>
 - G. Ann Campbell, Sonar, “Cognitive Complexity,” 7 December 2016. <https://www.sonarsource.com/blog/cognitive-complexity-because-testability-understandability/>
 
-Seams, slice cuts, and the two review lists. Conflicts, and claims that were not adopted, are checked in `harness-sources/14-matt-pocock.md`.
+Seams, slice cuts, and the two review lists. Conflicts, and claims that were not adopted, are checked in `Sources/14-matt-pocock.md`.
 
 - Matt Pocock, skills repository, created 3 February 2026, `main` read 27 October 2026. <https://github.com/mattpocock/skills>
 - Matt Pocock, skill index, read 27 October 2026. <https://aihero.dev/skills>
@@ -1599,7 +1599,7 @@ Seams, slice cuts, and the two review lists. Conflicts, and claims that were not
 - Matt Pocock, “How To Make Codebases AI Agents Love,” 26 February 2026. <https://www.aihero.dev/how-to-make-codebases-ai-agents-love>
 - Matt Pocock, “5 Agent Skills I Use Every Day,” 16 March 2026. <https://www.aihero.dev/5-agent-skills-i-use-every-day>
 
-Unattended runs. Who may start one, who may write, and who may merge. Conflicts, and the factory sentences that were not adopted, are in `harness-sources/17-unattended-runs.md`.
+Unattended runs. Who may start one, who may write, and who may merge. Conflicts, and the factory sentences that were not adopted, are in `Sources/17-unattended-runs.md`.
 
 - GitHub, “Risks and mitigations for GitHub Copilot cloud agent,” fetched 3 November 2026. <https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/risks-and-mitigations>
 - GitHub, “About GitHub Agentic Workflows,” fetched 3 November 2026. <https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-github-agentic-workflows>
