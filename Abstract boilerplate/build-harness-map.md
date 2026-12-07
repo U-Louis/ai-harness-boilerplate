@@ -62,7 +62,7 @@ flowchart LR
   grill --> note["A harness-sources note, only when the suggestion depends on a claim in it"]
 ```
 
-`21-operational-factory.md` is the note for the line between a guide and a check. `23-domain-watch.md` is the note for a standing check on how the domain moves. That watch is not the Observe step. Observe reads harness signals.
+`21-operational-factory.md` is the note for the line between a guide and a check. `23-domain-watch.md` is the note for a standing check on how the domain moves. `24-design-system.md` is the note for binding a session to a design a person has already published. That watch is not the Observe step. Observe reads harness signals. A design system is not a workflow line.
 
 The product supplies domain and stack through the answers, and, on an existing repository, through the files. A missing file is `unset`. The grill does not install a factory, a bundled workflow, a skill pack, or a scaffold, and it does not approve, merge, or deploy. A request to write or apply the suggestion is answered by repeating the suggestion.
 
@@ -88,7 +88,7 @@ flowchart TB
 | --- | --- | --- |
 | A · Glimpse | Actors, outcome, non-goals, constraints already known. No technology. | The answer is a framework used to skip the outcome. Unknowns stay questions. |
 | B · Domain | Mechanisms with one shape, data classes, irreversible edits. Then which movements would change a decision already accepted. A price, a public page, another company, a new product, a regulation, the product’s own history, and a conversation with a customer are examples, not a default list. | Accepted examples are the pin. A glossary is not. A movement they do not name stays `unset`. The dial for a watch they keep is topic 18. |
-| C · Tech | Language, framework, forge, boot, test, journey, secret scanner, where the trace lives. | A command is unknown. That command stays `unset`, and the suggestion names the stage that cannot start. A detector's guess is not a choice. |
+| C · Tech | Language, framework, forge, boot, test, journey, secret scanner, where the trace lives, and the design system. The design system is this repo, a pinned package from another project, or a registry they name. | A command is unknown. That command stays `unset`, and the suggestion names the stage that cannot start. A detector's guess is not a choice. While the design system is `unset`, a UI slice has no visual bar. |
 | D · Lines | Product, slice, bug, ship, as stops. | A small change would skip its spec, unless the user says that departure out loud. |
 | E · Dial | Four answers on each topic, in order, after the three ends are stated. | The answer is silence. "Does not look" is recorded as a departure. |
 | F · Placement | Each forbid and each ask-first, read back as a human gate, a forge rule, a sensor, or a guide. | This is the last question. A sensor with no command is absent, and the stage that needs it does not start. |
@@ -136,7 +136,7 @@ flowchart LR
 
 Ship. Promote stays a person until a canary and a rehearsed rollback exist.
 
-These fields ride on the lines. They are constitution choices from the dial, not extra stages: risk classes, complexity, security, capacity, reliability, privacy, operability, review, retry, unattended starts, cleanup, instruction age, the signals the user will actually read, and a domain watch. A domain watch is not the Observe step. Observe reads the harness. A domain finding re-enters the product line only when a person accepts that it changes intent or accepted behavior.
+These fields ride on the lines. They are constitution choices from the dial, not extra stages: risk classes, complexity, security, capacity, reliability, privacy, operability, review, retry, unattended starts, cleanup, instruction age, the signals the user will actually read, a domain watch, and a design system. A domain watch is not the Observe step. Observe reads the harness. A domain finding re-enters the product line only when a person accepts that it changes intent or accepted behavior. A design system is not a workflow line. A UI slice still goes spec, plan, implement, verify, evidence, merge. While the system is unset, the visual bar has nothing to measure.
 
 ## The dial
 
@@ -167,7 +167,7 @@ flowchart LR
   missing -->|no| absent["Sensor absent. That stage does not start"]
 ```
 
-## Eighteen topics
+## Nineteen topics
 
 The order is the basis order. Where the basis names a single stance, the other columns say so.
 
@@ -191,6 +191,7 @@ The order is the basis order. Where the basis names a single stance, the other c
 | 16 | Instructions over time | `instruction-model` named, or `unset`. Compensations are dated and removed when the model changes. Invariants, frozen oracles, and fragile commands stay | A repeated miss becomes a check, or a judgement in the reviewer file | The constitution pasted into the always-loaded file. That file stays a short map into `docs/` |
 | 17 | Signals the user will read | Slice resolution, two-week line churn, defects found after production, time at the spec gate, attempts to weaken an accepted example, verifier rejects where the author's tests were already green | The basis names no second scoreboard | Lines of code, prompt count, or a green suite, if the user explicitly chooses that departure |
 | 18 | Domain watch | A person names each watch before it runs: the question that would change an accepted decision, the source class, the fields stored as the baseline, a cadence or `unset`, and who may turn an observation into a change of intent, of a price, or of a public claim. The agent may draft the list. It does not accept it. An observation is not an interpretation | Looser: “monitor the market,” a vendor turns a sentence into the URLs and the schedule, and a detection rewrites a comparison, a price, or the intent. Stricter: no agent fetch, a person brings every external item, and every signal waits, including one that changes nothing | A watch they did not name. A cadence, a competitor, a URL, or a threshold they did not name. A current row with no retained past, offered as a history. The legal line, until they record it. This watch is not the Observe step |
+| 19 | Design system | One system a person has named, already in this repo or installed from another project as a versioned package. Tokens and component names are what a session obeys. The agent drafts a screen from those components. It does not publish the system, add a component, a token, or a color, or accept a new visual baseline | Looser: extract a look from a screenshot or a URL and use it, or copy a public kit and restyle it, with a guide and no sensor. Stricter: no generated screen until a person has drawn the frame, and the agent only fills props on components that frame already mapped to code | `design-system` unset. A UI slice then has no visual bar, and the check reports and does not block. A package version, a registry URL, or a sensor command they did not name. A system they did not name. A screen that is on-system and the wrong screen. That miss stays |
 
 `read` means a person other than the author reads the diff, including the tests, on a risk class, when nobody can name the blind spot, and on a sample of evidence-only merges. `metrics` means that person reads the evidence and play-tests the running system, and does not read the agent diff.
 
@@ -222,7 +223,7 @@ flowchart TD
   suggestion --> s["A sensor · command, version pin if given, remedy sentence"]
 ```
 
-Constitution fields, each a value the user gave or the token `unset`: `complexity-score`, `complexity-ceiling`, `complexity-tools`, `diff-posture`, `instruction-model`, `asvs-level`, `secret-scan-command`, the five latency fields, page size, payload, timeout, rate, near-duplicate handling, the `AGENTS.md` line budget, code owners, the one-mechanism list, the risk-class list, the retry cap, unattended starts, merge identity, promote identity, `domain-watch`. `domain-watch` is the list they named. Each kept item has the question, the source class, the baseline fields, the cadence or `unset`, and who may accept a change of intent, of a price, or of a public claim. While the list is `unset`, no domain fetch starts. While the legal line is `unset`, an agent fetch of a source they did not name does not start.
+Constitution fields, each a value the user gave or the token `unset`: `complexity-score`, `complexity-ceiling`, `complexity-tools`, `diff-posture`, `instruction-model`, `asvs-level`, `secret-scan-command`, the five latency fields, page size, payload, timeout, rate, near-duplicate handling, the `AGENTS.md` line budget, code owners, the one-mechanism list, the risk-class list, the retry cap, unattended starts, merge identity, promote identity, `domain-watch`, `design-system`. `domain-watch` is the list they named. Each kept item has the question, the source class, the baseline fields, the cadence or `unset`, and who may accept a change of intent, of a price, or of a public claim. While the list is `unset`, no domain fetch starts. `design-system` is the system they named: this repo, a pinned package, or a registry. While it is `unset`, a UI slice has no visual bar and the check reports and does not block. A package version, a registry URL, and the sensor command stay `unset` until they name them. While the legal line is `unset`, an agent fetch of a source they did not name does not start.
 
 While a field is `unset`, the same row states the consequence: the check reports and does not block, the stage does not start, or the merge does not happen.
 
