@@ -1,6 +1,6 @@
 # ai-harness-boilerplate
 
-A foundation for building an AI harness. An abstract approach, independent of any particular technology or domain specification, meant to be adapted to any real project.
+Foundationals for an AI harness. A research on the state of the art, transcribed into leverageable skills.
 
 ## What you get
 
