@@ -2,18 +2,18 @@
 
 Shared basis for the two skills. [new-harness](../.cursor/skills/new-harness/SKILL.md) starts from an empty product. [existing-harness](../.cursor/skills/existing-harness/SKILL.md) starts from a repository that already exists. The picture is [build-harness-map.md](build-harness-map.md).
 
-This file adds no recommendation. [Abstract-boilerplate.md](Abstract-boilerplate.md) stays the reason for a rule. [workflow.md](workflow.md) draws that policy and adds no rule. A skill that follows this basis suggests. It does not write the harness.
+This file adds no recommendation. [Abstract-boilerplate.md](../../Digest/Abstract-boilerplate.md) stays the reason for a rule. [workflow.md](../workflow.md) draws that policy as four sets of skills and adds no rule. A skill that follows this basis suggests. It does not write the harness.
 
 ## What the session reads
 
 Before the first question:
 
 - README.md
-- Abstract boilerplate/Abstract-boilerplate.md
-- Abstract boilerplate/workflow.md
+- Abstract boilerplate/Digest/Abstract-boilerplate.md
+- Abstract boilerplate/Practical tools/workflow.md
 - This file
 
-Open another file in `Abstract boilerplate/harness-sources/` only when a suggestion you are about to make depends on a claim that file states. `21-operational-factory.md` is the note for the line between a guide and a check. `23-domain-watch.md` is the note for a standing check on how the domain moves. `24-design-system.md` is the note for binding a session to a design a person has already published. The digest is the reason for a rule. `workflow.md` draws the same rules as four lines and adds none. A domain watch is not the Observe step. Observe reads harness signals. A design system is not a workflow line.
+Open another file in `Abstract boilerplate/harness-sources/` only when a suggestion you are about to make depends on a claim that file states. `21-operational-factory.md` is the note for the line between a guide and a check. `23-domain-watch.md` is the note for a standing check on how the domain moves. `24-design-system.md` is the note for binding a session to a design a person has already published. The digest is the reason for a rule. `workflow.md` is the map of the four sets and adds no rule. Open the set, and [session.md](session.md), when the suggestion depends on a step. A domain watch is not the Observe step. Observe reads harness signals. A design system is not a workflow line.
 
 The product supplies the domain and the stack through the user's answers. On an existing repository, the files supply what was already chosen, and an absent file is `unset`.
 

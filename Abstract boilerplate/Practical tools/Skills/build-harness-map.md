@@ -58,7 +58,7 @@ flowchart LR
 flowchart LR
   grill["The grill"] --> basis["build-harness-prompt.md · the shared basis"]
   grill --> digest["Abstract-boilerplate.md · the reason for a rule"]
-  grill --> lines["workflow.md · the same policy as four lines"]
+  grill --> lines["workflow.md · four sets of skills"]
   grill --> note["A harness-sources note, only when the suggestion depends on a claim in it"]
 ```
 

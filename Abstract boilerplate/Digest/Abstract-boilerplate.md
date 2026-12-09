@@ -2,7 +2,7 @@
 
 What published practice still says about an agent harness when no language, framework, or product domain is assumed. A project adapts it by filling a constitution. The prompts, artifacts, and gates below are that digest.
 
-This file is outer policy for a coding agent that already has a loop. Each prompt in [§17](#17-prompt-contracts) is one job. A later prompt may read an earlier artifact. It must not redo that job. The same policy, drawn as four lines, is [workflow.md](workflow.md). That file adds no rule. The basis for grilling those choices on one product is [build-harness-prompt.md](build-harness-prompt.md). [build-harness-map.md](build-harness-map.md) draws that basis. The two skills that use it only suggest. Those files add no rule.
+This file is outer policy for a coding agent that already has a loop. Each prompt in [§17](#17-prompt-contracts) is one job. A later prompt may read an earlier artifact. It must not redo that job. The same policy, drawn as four sets of skills, is [workflow.md](<../Practical tools/workflow.md>). That file adds no rule. The basis for grilling those choices on one product is [build-harness-prompt.md](build-harness-prompt.md). [build-harness-map.md](build-harness-map.md) draws that basis. The two skills that use it only suggest. Those files add no rule.
 
 Detailed notes for the claims in this file live in `harness-sources/` (01 through 19). Notes 18 and 19, read 26 November 2026, are the securing and security-testing dossiers. Their bars were not carried into this file. Notes 20 through 24 were not carried into this file either. Note 23, read 7 December 2026, is the domain watch. Note 24, read 7 December 2026, is the design system. The questions they support are in the grill basis.
 
@@ -368,7 +368,7 @@ An `invalid` verdict has no `fix.md`. A reproduction that was not exercised cann
 
 ## 7. Outer workflow, from a glimpse to the pipeline
 
-The build moves from a glimpse to a release candidate in a fixed stage order, and a stage starts when its input artifact validates. After the feature list exists, the work proceeds one vertical slice at a time. The product line, the slice line, the bug line, and the ship line are drawn together in [workflow.md](workflow.md).
+The build moves from a glimpse to a release candidate in a fixed stage order, and a stage starts when its input artifact validates. After the feature list exists, the work proceeds one vertical slice at a time. The product set, the slice set, the bug set, and the ship set are drawn in [workflow.md](<../Practical tools/workflow.md>).
 
 ```text
 glimpse
