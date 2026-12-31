@@ -1,6 +1,6 @@
 # How we test that an application is secure
 
-Source dossier. Research date: 26 November 2026. Read against [§10](<../Digest/Abstract-boilerplate.md>) and [§13](<../Digest/Abstract-boilerplate.md>) of `Abstract-boilerplate.md`. Those sections were not rewritten from this note. How the application is secured in the first place is `18-securing-an-application.md`. The pass/fail product list remains `08-quality-attributes.md`. Who may block a merge on a noisy check remains `09-quality-gates.md`.
+Source dossier. Research date: 26 November 2026. Read against [§10](<../Digest/Abstract-boilerplate.md>) and [§13](<../Digest/Abstract-boilerplate.md>) of `Abstract-boilerplate.md`. On 31 December 2026 the placement of secret scanning, SCA, SAST, and DAST was carried into §10, §11, §13, and §14. The rest of this note was not. How the application is secured in the first place is `18-securing-an-application.md`. The pass/fail product list remains `08-quality-attributes.md`. Who may block a merge on a noisy check remains `09-quality-gates.md`.
 
 Pages below were fetched in full unless a claim is marked as a vendor’s own sentence or as a run this dossier did not repeat. “Primary” means the project or the agency wrote the page.
 
@@ -138,7 +138,7 @@ The user asked for tools of this kind. The pages read are the repository README 
 
 ## An assembly, not a standard
 
-This is the set this note would wire for the digest’s three triggers, using only tools whose pages were read, and only checks that can fail closed. It is not a requirement of WSTG, SSDF, or ASVS. §10 was not edited to require it.
+This is the set this note would wire for the digest’s three triggers, using only tools whose pages were read, and only checks that can fail closed. It is not a requirement of WSTG, SSDF, or ASVS. §10 now carries where the four scanners run. It does not carry the tools named here.
 
 **Every change.** The forge secret push-protection the digest already cites, plus a pipeline secret scan that still runs when the push is large. Gitleaks is a candidate for that pipeline scan, with the feature-complete warning. A dependency scan of the lockfile with Trivy or OSV-Scanner; a new dependency the scan does not know about still stops the slice, because absence from a database is not a review. SAST blocks only on rules already treated as type errors. A fresh Opengrep or CodeQL pack reports until that trust exists, which is chapter 20.
 
@@ -178,7 +178,7 @@ A DAST job against production, an unpinned Nuclei template update, and a SAST pa
 
 ## What this note does not install
 
-No scanner is added to §10’s fail line. No CVSS cutoff, no EPSS threshold, no finding-count budget, no Nuclei template pin, no CybeDefend severity default. The every-change row stays secrets, a named new dependency, and validation. The critical-path row stays the allow and the deny. The release row stays the ASVS level. The assembly above is the candidate for a later edit of those rows, after a project has seen the false positives of the particular rule pack.
+No scanner product is named in §10. No CVSS cutoff, no EPSS threshold, no finding-count budget, no Nuclei template pin, no CybeDefend severity default. The three trigger rows in §10 are unchanged. Its fail line gained a vulnerable version the change introduces, and a SAST rule the constitution made blocking. A rule pack still reports until a project has seen its false positives and named the rules that block. The IaC and CI scans, the register, and the KEV and EPSS ordering stay candidates in the assembly above.
 
 ## Also read, not ranked
 

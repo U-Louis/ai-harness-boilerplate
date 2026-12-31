@@ -16,13 +16,13 @@ Push guard → Schema → Fitness → Tests → Boot → Journeys → Scans
 | [Tests](ship/pipeline.md) | Tool | Unit and contract results | Red blocks the merge |
 | [Boot](ship/pipeline.md) | The job | An instance that cannot see another slice’s data or another run’s metrics | A shared database, or a production URL |
 | [Journeys](ship/pipeline.md) | Tool, driving the booted app. GO | Core journeys and the slice journey | Red, while the job stays fast and deterministic |
-| [Scans](ship/pipeline.md) | Tool, GS | A second secret look, and dependency review on the lockfile diff | A new vulnerable package, or a dependency the plan did not name |
+| [Scans](ship/pipeline.md) | Tool, GS | A second secret look, dependency review on the lockfile diff, and SAST | A secret, a new vulnerable package, a dependency the spec did not name, or a SAST rule the constitution made blocking |
 | [Triggered](ship/pipeline.md) | Tool and verifier, when due | Fault, security cases, capacity | A triggered case that is red |
 | [Evidence](ship/pipeline.md) | The job stores output. The steward reads it at G3 | Commands, versions, and results, bound to the commit | The upload is not the check. The exit code of the jobs is the check |
 | **G3 / G4** | **Steward** | Evidence accepted, posture applied | No merge until both gates pass. The record is the [slice set](slice.md) |
 | Merge | Not the implementer | The integration line | A red invariant, in either posture |
 | [Candidate](ship/release.md) | Release runner | A candidate identified by commit | Built from anywhere other than the integration line |
-| [Rehearsal](ship/release.md) | Release runner, off production. GR | Promote, core journey, roll back, core journey | No promote |
+| [Rehearsal](ship/release.md) | Release runner, off production. GR | Promote, core journey, SCA and DAST on the candidate once named, roll back, core journey | No promote |
 | **Approve** | **A reviewer who did not start the deploy** | Permission to read production secrets and move traffic | The release runner is not a reviewer and is not on the bypass list |
 | **Canary** | The controller, after the human allows the environment | A fraction of traffic, compared with the control on a pre-declared signal | A bad signal pauses and rolls back, then someone diagnoses |
 | **Widen** | The same controller | The rest of traffic | A second canary overlapping the first |

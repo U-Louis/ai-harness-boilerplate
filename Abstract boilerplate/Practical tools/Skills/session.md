@@ -50,9 +50,9 @@ A check blocks when the result is objective, a program can fail it, it is fast a
 | GA | Auditor checklist re-run on the latest tree | Reject with the failing rows |
 | G3 | The frozen example fails a small rule change | No merge |
 | G4 | Routing posture. Read: a person other than the author reads the change, including the tests. Metrics: the person reads the evidence and does not read the agent diff | Unset does not merge |
-| GS | Secret, dependency, and auth cases when their trigger fires | No merge |
+| GS | Secret, dependency, and auth cases when their trigger fires, and the SAST rules the constitution made blocking | No merge |
 | GC | Capacity and efficiency budgets. Soft before release, hard at promotion | No promote |
-| GR | Release rehearsal and rollback | No promote |
+| GR | Release rehearsal and rollback, plus SCA on the candidate and DAST on staging once named | No promote |
 | GG | Doc and feature-list schema | No session start |
 | GW | Secret-bearing workflow on a branch an unattended run opened | No such workflow until a person who did not write the trigger allows it |
 
@@ -71,7 +71,8 @@ The ladder is [§13](../../Digest/Abstract-boilerplate.md). Expected values are 
 | Independent cases | Other actor, replay, malformed input, from the spec | Verifier, after the slice |
 | Regression | Features already marked passing | Every session start, and CI |
 | Fault | Slow or dead dependency, duplicate submit | The modules that need it |
-| Security | Cross-actor, secret scan, a named dependency | When the trigger fires |
+| Security | Cross-actor, secret scan, dependency review, blocking SAST rules | When the trigger fires |
+| Security, running candidate | DAST on the named staging host, and SCA on the candidate | Rehearsal |
 | Capacity | The named bar under the stated load | Quality evidence, then promotion |
 | Rollback rehearsal | Promote and return | Release |
 

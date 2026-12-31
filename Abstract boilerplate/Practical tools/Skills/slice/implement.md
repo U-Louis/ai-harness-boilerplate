@@ -10,6 +10,6 @@ At each accepted seam: one failing test whose expected value is the frozen examp
 
 Same session. The implementer reads the tool’s remedy. GI, GM. Writes green local commands. Not a pass flag. Verify stays stopped while this is red.
 
-Format and lint, with inline suppression off. Dependency edges and cycles. A mutation survivor on the decision this slice changed. The complexity score, once the constitution names the score and a ceiling. An answer to a reported near-duplicate. An example that asserts nothing. This green is feedback. The merge gate is a later re-run on the combined tree, reported by a pinned app.
+Format and lint, with inline suppression off. Dependency edges and cycles. A mutation survivor on the decision this slice changed. The complexity score, once the constitution names the score and a ceiling. An answer to a reported near-duplicate. An example that asserts nothing. The SAST rules the constitution made blocking. This green is feedback. The merge gate is a later re-run on the combined tree, reported by a pinned app.
 
 Verify is the next skill, in the [slice set](../slice.md).

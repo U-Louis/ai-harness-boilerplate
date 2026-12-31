@@ -4,7 +4,7 @@ What published practice still says about an agent harness when no language, fram
 
 This file is outer policy for a coding agent that already has a loop. Each prompt in [§17](#17-prompt-contracts) is one job. A later prompt may read an earlier artifact. It must not redo that job. The same policy, drawn as four sets of skills, is [workflow.md](<../Practical tools/workflow.md>). That file adds no rule. The basis for grilling those choices on one product is [build-harness-prompt.md](<../Practical tools/Skills/build-harness-prompt.md>). [build-harness-map.md](<../Practical tools/Skills/build-harness-map.md>) draws that basis. The two skills that use it only suggest. Those files add no rule.
 
-Detailed notes for the claims in this file live in `Sources/` (01 through 19). Notes 18 and 19, read 26 November 2026, are the securing and security-testing dossiers. Their bars were not carried into this file. Notes 20 through 25 were not carried into this file either. Note 22, read 7 December 2026, is the stack currency. Note 23, read 7 December 2026, is the domain watch. Note 24, read 7 December 2026, is the design system. Note 25, read 7 December 2026, is the human-facing record. The questions they support are in the grill basis.
+Detailed notes for the claims in this file live in `Sources/` (01 through 19). Notes 18 and 19, read 26 November 2026, are the securing and security-testing dossiers. The placement of the four scanners in [§10](#where-the-four-scanners-run) is drawn from note 19. The other bars in those notes were not carried into this file. Notes 20 through 25 were not carried into this file either. Note 22, read 7 December 2026, is the stack currency. Note 23, read 7 December 2026, is the domain watch. Note 24, read 7 December 2026, is the design system. Note 25, read 7 December 2026, is the human-facing record. The questions they support are in the grill basis.
 
 ---
 
@@ -623,7 +623,29 @@ Three triggers, and “Every slice that crosses a trust boundary” is the wrong
 
 AISVS Appendix C is stricter than these three rows at Level 1: AC.4.1 requires a different human on every AI-generated change. Read reviews the risk classes, an unnamed blind spot, and a sample. Metrics does not review the agent diff. Both depart from that control. AC.8.1 matches this document only when the forge refuses the implementer’s self-merge. AC.4.2, Level 2, asks for SAST, IAST, DAST, secret scanning, IaC scanning, and SCA on every AI pull request. This document does not claim AC.4.2 at M1. Secret scan, the named dependency, and the allow and validation cases are the checks that can fail closed on a slice now.
 
-Fail: a cross-actor case succeeds on a path the diff touched, a secret scan hits, a new dependency is unnamed, or the release-level set is red.
+Fail: a cross-actor case succeeds on a path the diff touched, a secret scan hits, a new dependency is unnamed, the change introduces a dependency version with a known advisory, a SAST rule the constitution made blocking fires, or the release-level set is red.
+
+#### Where the four scanners run
+
+Secret scanning, SCA, SAST, and DAST are not one gate. Each fails for a different reason and on a different clock. The split is this document’s, drawn from OWASP’s testing framework, SSDF, and Google’s rule for a blocking check (`Sources/19-security-testing.md`). It adds no gate and no workflow line.
+
+| Check | Runs | Blocks |
+| --- | --- | --- |
+| Secrets | At the push, then in the pipeline. Git history once, at adoption | The push and the merge (GS), from the skeleton |
+| SCA, the change | The lockfile diff, on the pull request | The merge (GS): a dependency the spec does not name, or a version this change introduces that has a known advisory |
+| SCA, the existing tree | On a clock, and on the release candidate | Not an unrelated slice. A finding opens a fix or a tracked row. At release it blocks under the policy the constitution named (GR) |
+| SAST | The self-check, then the pipeline | The merge (GS), only for the rules the constitution made blocking. Every other rule reports to the security lens |
+| DAST | The candidate, on the staging host the constitution named, during rehearsal. Also on a schedule | The promote (GR), only for the rules the constitution made blocking. Never the slice merge |
+
+A leaked secret is revoked. Deleting the line does not clear it, because the value stays in history.
+
+A SAST or DAST rule becomes blocking one at a time: run it in report, fix or baseline the existing hits, then name it. A report has an owner, or it is a warning people learn to skip. DAST does not touch production or a host the constitution did not name, and its rule set is pinned.
+
+Until a command is named, that check does not run, and the release does not claim it. Until the blocking rules or the release policy are named, the check reports and does not block. This document installs no scanner, no severity cutoff, and no patch window.
+
+An exception to an advisory, or to a blocking rule, is the steward’s. It records the finding, the reason, the owner, and an expiry date the steward names. An expired exception blocks again. The implementer cannot write one, and a secret has none.
+
+None of the four finds a missing authorization check that is local business logic. The allow case and the deny case stay the check for that. Running DAST on every AI pull request, with the other scans AC.4.2 lists, is the stricter published end. It costs a slower slice.
 
 ### Reliability
 
@@ -693,6 +715,7 @@ The implementer can run these checks and read a remedy in the failure text. That
 - unit and contract checks
 - the slice journey
 - secret scan
+- the SAST rules the constitution made blocking, once it names them
 
 Inline suppression is off in CI (`linterOptions.noInlineConfig`, or ESLint’s `--no-inline-config`). ESLint applies a disable comment before a rule that tries to ban disable comments, so that second rule does not close the hole. These notes contain no counted study of agents inserting disable comments. The switch is this document’s rule because the escape hatch is documented. A change to the linter config or the workflow is a risk class in [§5](#5-roles). G4 applies the constitution’s diff-posture.
 
@@ -744,9 +767,9 @@ Each gate names an owner and a consequence, and a hard gate stops the next step 
 | GA | Auditor checklist re-run | yes | hard | Auditor | Reject with evidence |
 | G3 | Frozen example fails a small rule change | yes | hard | Steward | No merge |
 | G4 | Routing posture | yes | hard | Steward | Apply diff-posture. Read: a person other than the author reads the change, including the tests. Metrics: the person reads the evidence and does not read the agent diff. Unset does not merge |
-| GS | Secret, dependency, auth cases on the triggers in §10 | yes, when triggered | hard | Tool + verifier | No merge |
+| GS | Secret, dependency, and auth cases on the triggers in §10, and the SAST rules the constitution made blocking | yes, when triggered | hard; a SAST rule not yet named reports | Tool + verifier | No merge |
 | GC | Capacity and efficiency budgets | M6 and hot paths | hard at M7, soft before | Tool | No promote |
-| GR | Release rehearsal and rollback | M7 | hard | Release runner + steward | No promote |
+| GR | Release rehearsal and rollback, plus SCA on the candidate and DAST on staging once the constitution names them | M7 | hard; a scan with no blocking rule or policy named reports | Release runner + steward | No promote |
 | GG | Doc and feature-list schema | yes | hard | Tool | No session start |
 | GW | Secret-bearing workflows on a branch an unattended run opened | when the start is an issue, a comment, a clock, or another run | hard | A person who did not write the triggering text | No workflow that holds a secret |
 
@@ -852,7 +875,8 @@ The ladder runs from an example a person can reject, through the journey on the 
 | Independent cases | Cases from the spec the author did not encode: other actor, replay, malformed, timeout | Verifier, expected value from the spec | After the slice | Gate GV |
 | Regression | Previously green features | Tool | Every session start and CI | GO |
 | Fault | Slow or dead dependency, duplicate submit | Implementer | M3, M5 | CI for those modules |
-| Security | Cross-actor on a critical path, secret scan, named dependency | Tool + verifier | The triggers in §10 | GS |
+| Security | Cross-actor on a critical path, secret scan, dependency review, blocking SAST rules | Tool + verifier | The triggers in §10 | GS |
+| Security, running candidate | DAST on the named staging host, and SCA on the candidate | Release runner | Rehearsal | GR |
 | Capacity | The named bar under the stated load | Release/quality slice | M6, hot paths | GC |
 | Rollback rehearsal | Promote and return | Release runner | M7 | GR |
 
@@ -892,14 +916,15 @@ change
   → unit + service/contract
   → boot isolated instance
   → core journeys + slice journey
-  → secret scan (second look) and dependency review
+  → secret scan (second look), dependency review, SAST
   → [if triggered] fault, security cases, capacity
   → evidence bundle stored with the commit
   → audit status
   → G3/G4
   → merge to the integration line
   → release candidate
-  → rehearsal: promote, run core journey, roll back, run core journey
+  → rehearsal: promote, run core journey, SCA and DAST on the candidate,
+    roll back, run core journey
   → steward approves the production environment
   → canary, then widen
 ```
@@ -1254,10 +1279,12 @@ The release runner builds a candidate and rehearses promote and rollback off pro
 Purpose: produce a candidate and a rehearsal record.
 Input: integration line, constitution budgets, core feature ids.
 Do: run the pipeline, store the evidence bundle, promote in the
-    non-production environment, run the core journeys, roll back,
-    run them again. Prepare the canary comparison. Do not move
+    non-production environment, run the core journeys, run the SCA
+    and DAST commands the constitution named, roll back, run the
+    journeys again. Record an unnamed scan as not run. Prepare the canary comparison. Do not move
     production traffic.
-Do not: approve the production environment. Do not skip a red hard gate.
+Do not: point a scan at production or at a host the constitution
+    did not name. Do not approve the production environment. Do not skip a red hard gate.
     Do not merge the integration line if you are the implementer identity.
 Output: docs/evidence/release/<id>.md
 Gate: GR. The steward approves the production environment.
@@ -1474,7 +1501,7 @@ Also refused, with the reasons in the source note: a reviewer that commits, a re
 
 ## 22. Sources
 
-Primary pages used for the rules above. The notes in `Sources/` (01 through 25) are the check for conflicts, second-hand pages, and claims that were not carried into this file. Notes 18 and 19 were not used to rewrite §10. Note 20 was not used to add a glossary to §6. Note 21 was not used to install a factory or to rewrite the workflow. Note 22 was not used to add a stack-currency gate or to grant a bot the merge. Note 23 was not used to add a domain watch to Observe or to start a fetch. Note 24 was not used to add a visual gate or to install a design system. Note 25 was not used to add a docs site, a diagram, or a generator.
+Primary pages used for the rules above. The notes in `Sources/` (01 through 25) are the check for conflicts, second-hand pages, and claims that were not carried into this file. Note 18 was not used to rewrite §10. Note 19 was used for where the four scanners run in §10, and not to install a scanner or a cutoff. Note 20 was not used to add a glossary to §6. Note 21 was not used to install a factory or to rewrite the workflow. Note 22 was not used to add a stack-currency gate or to grant a bot the merge. Note 23 was not used to add a domain watch to Observe or to start a fetch. Note 24 was not used to add a visual gate or to install a design system. Note 25 was not used to add a docs site, a diagram, or a generator.
 
 Harness, the runtime, and the outer policy:
 
@@ -1534,7 +1561,7 @@ Artifacts, workflow, modules:
 - Anthropic, dynamic workflows in Claude Code, engineering post 2 June 2026. <https://claude.com/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code>
 - Claude Code, code review. <https://code.claude.com/docs/en/code-review>
 
-Attributes, gates, tests, CI, measurement. How an application is secured, and how that is tested, are `Sources/18-securing-an-application.md` and `Sources/19-security-testing.md` (26 November 2026). Those notes do not change the security bars below.
+Attributes, gates, tests, CI, measurement. How an application is secured, and how that is tested, are `Sources/18-securing-an-application.md` and `Sources/19-security-testing.md` (26 November 2026). Note 19 is the source for where the four scanners run in [§10](#where-the-four-scanners-run).
 
 - OWASP ASVS. <https://asvs.dev/>
 - OWASP API Security Top 10, 2023, unrestricted resource consumption. <https://owasp.org/API-Security/editions/2023/en/0xa4-unrestricted-resource-consumption/>
